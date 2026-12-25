@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bioneeti | Biology Faculty</title>
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --ink: #17243a;
+      --muted: #55657d;
+      --accent: #0f766e;
+      --border: #dce5e1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--ink);
+      color: #ffffff;
+      padding: 48px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 8px; }
+    header p { color: #cbd5e1; }
+    main {
+      max-width: 820px;
+      margin: -24px auto 40px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    }
+    h2 { font-size: 1.3rem; margin-bottom: 14px; color: var(--accent); }
+    .contact-list { list-style: none; display: grid; gap: 12px; }
+    .contact-list a { color: var(--ink); text-decoration: none; font-weight: 600; }
+    .contact-list a:hover { color: var(--accent); text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 16px 20px 36px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bioneeti</h1>
+    <p>Concept-driven Biology preparation for NEET-UG</p>
+  </header>
+
+  <main>
+    <section class="card" id="contact">
+      <h2>Contact Details</h2>
+      <ul class="contact-list">
+        <li><strong>Contact Number:</strong> <a href="tel:+918107722317">8107722317</a></li>
+        <li><strong>Email:</strong> <a href="mailto:keshuram183@gmail.com">keshuram183@gmail.com</a></li>
+        <li><strong>Address:</strong> Kuchaman City</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Bioneeti &middot; Kuchaman City
+  </footer>
+</body>
+</html>
